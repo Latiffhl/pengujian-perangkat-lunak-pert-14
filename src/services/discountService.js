@@ -25,9 +25,9 @@ function hitungDiskon(usia, totalBelanja) {
   }
 
   let diskonPersen = 0;
-  var pajak = 0.11;
 
-  if (usia >= 60 && usia != null) {
+
+  if (usia >= 60) {
     diskonPersen += 0.10;
   }
 
